@@ -1,10 +1,10 @@
-git initNama : Noval Oktamuza
+Nama : Noval Oktamuza
 
 NIM : 24090011
 
 Link Github Repository : https://github.com/kyouo/UTS_Noval_24090011
 
-Link Github Pages : 
+Link Github Pages : https://kyouo.github.io/UTS_NovalOktamuza_24090011/
 
 Email: oktamuzanoval@gmail.com
 
